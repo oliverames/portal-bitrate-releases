@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Portal Bitrate</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 30 Nov 2026 15:19:39 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[65 Mbps is now the recommended setting, and an optional Wi-Fi fallback keeps the boost working while your Ethernet cable is out.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-37/PortalBitrate-1.0.dmg" length="3855388" type="application/octet-stream" sparkle:edSignature="+8aq81AU0HOTgdiKd5WiWHILZWg8ZLAhaPIEwkypWfmY07mJLPXNXkzbt0UkO4rogUx/Q8eD5uy83/gVYkqbBg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 30 Nov 2026 14:47:29 -0500</pubDate>
             <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
             <sparkle:version>36</sparkle:version>
@@ -30,6 +41,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: obLb5OwuFUUjiMJfpU7xhYt1jDAbOy/rfFrkqrUwtnvj7L2rZSWozPBJmiA10vUMewGeuTbaLyaPqS3/F35dBA==
-length: 2239
+edSignature: IJsgOTrRXMGqFMq7fGJnsJOInHgUvNFTOeAJa1J3PT+B0qYYqpRE8wefqUQEbhNYtUE52BGuJ9Vlg22jCS2xAg==
+length: 3143
 -->
