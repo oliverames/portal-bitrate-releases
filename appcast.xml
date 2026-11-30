@@ -1,8 +1,21 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Portal Bitrate</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Mon, 30 Nov 2026 14:47:29 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[A mistyped license key can no longer undo a verified license, and the relay's status and log are readable on a fresh Mac.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-36/PortalBitrate-1.0.dmg" length="3845646" type="application/octet-stream" sparkle:edSignature="GaB9RRqN1gYTm+tWMJqyQApe04cFvUYSLR4i6WM7j7v1u/aDZ/aR2yL5BXFEZdThUXqUtTaI2PhBW71bbz/lDg=="/>
+        </item>
         <item>
             <title>1.0</title>
             <pubDate>Mon, 30 Nov 2026 14:37:54 -0500</pubDate>
@@ -12,10 +25,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
             <description sparkle:format="plain-text"><![CDATA[Portal Bitrate 1.0: raise your PlayStation Portal's bitrate from 35 to 200 Mbps, with signed automatic updates.
 ]]></description>
-            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-35/PortalBitrate-1.0.dmg" length="3844568" type="application/octet-stream" sparkle:edSignature="4hc+Z1FStaV8nV0YQqwn4OG9oVQmZFrc2Er67rSTV5vTRQAc88EHXDVmk0+33Dh0Hzup8Es30Gz0W6NY+6BzDA=="></enclosure>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-35/PortalBitrate-1.0.dmg" length="3844568" type="application/octet-stream" sparkle:edSignature="4hc+Z1FStaV8nV0YQqwn4OG9oVQmZFrc2Er67rSTV5vTRQAc88EHXDVmk0+33Dh0Hzup8Es30Gz0W6NY+6BzDA=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: 2JePClabu5Wz1NZsNr8jt29xuNf4OU/lh7Gmr3aVJ3jHBL4viANth4J5pHgvbd8b7DG44a5DA9shyFTML9NKAw==
-length: 1350
+</rss>
+<!-- sparkle-signatures:
+edSignature: obLb5OwuFUUjiMJfpU7xhYt1jDAbOy/rfFrkqrUwtnvj7L2rZSWozPBJmiA10vUMewGeuTbaLyaPqS3/F35dBA==
+length: 2239
 -->
