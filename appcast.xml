@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Portal Bitrate</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 30 Nov 2026 16:44:18 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[A fresh install now finds your PS5 and Portal by itself: turn on the PS5 and start a connection on the Portal. Saving devices with the boost off no longer leaves the menu stuck on setup.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-42/PortalBitrate-1.0.dmg" length="3958406" type="application/octet-stream" sparkle:edSignature="HL/9HCNYjmZ1+mRW2FEf8eIuvZ8qECycqkWLU7JMJZfNMkN6jtDitm7vGr7YHD7v3X6oQP4cipBpvA6OH5S8Ag=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 30 Nov 2026 15:52:30 -0500</pubDate>
             <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
             <sparkle:version>40</sparkle:version>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-37/PortalBitrate-1.0.dmg" length="3855388" type="application/octet-stream" sparkle:edSignature="+8aq81AU0HOTgdiKd5WiWHILZWg8ZLAhaPIEwkypWfmY07mJLPXNXkzbt0UkO4rogUx/Q8eD5uy83/gVYkqbBg=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 30 Nov 2026 14:47:29 -0500</pubDate>
-            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[A mistyped license key can no longer undo a verified license, and the relay's status and log are readable on a fresh Mac.
-]]></description>
-            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-36/PortalBitrate-1.0.dmg" length="3845646" type="application/octet-stream" sparkle:edSignature="GaB9RRqN1gYTm+tWMJqyQApe04cFvUYSLR4i6WM7j7v1u/aDZ/aR2yL5BXFEZdThUXqUtTaI2PhBW71bbz/lDg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Nc9Bvpb+DJvrp01TVNCM/ChlDXgGDUG0xhQSxdV4J5eYPcMHEGrPYMNhpSt+Pie288V3x2O86J8HZ5TA8UFHAQ==
-length: 3258
+edSignature: 8TrEY+1Q7+SpFkfX3U/WG7WA8pmzTTrQpDzXrA9hcNa43xVUPTyBeh+IiE5eBjmxO5dpdThs57MrU3n2BZ3kDQ==
+length: 3323
 -->
