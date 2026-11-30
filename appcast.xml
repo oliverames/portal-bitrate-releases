@@ -1,6 +1,21 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel>
-    <title>Portal Bitrate</title>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Portal Bitrate</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Mon, 30 Nov 2026 14:37:54 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Portal Bitrate 1.0: raise your PlayStation Portal's bitrate from 35 to 200 Mbps, with signed automatic updates.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-35/PortalBitrate-1.0.dmg" length="3844568" type="application/octet-stream" sparkle:edSignature="4hc+Z1FStaV8nV0YQqwn4OG9oVQmZFrc2Er67rSTV5vTRQAc88EHXDVmk0+33Dh0Hzup8Es30Gz0W6NY+6BzDA=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 2JePClabu5Wz1NZsNr8jt29xuNf4OU/lh7Gmr3aVJ3jHBL4viANth4J5pHgvbd8b7DG44a5DA9shyFTML9NKAw==
+length: 1350
+-->
