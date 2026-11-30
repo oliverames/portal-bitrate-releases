@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Portal Bitrate</title>
         <item>
             <title>1.0</title>
+            <pubDate>Mon, 30 Nov 2026 15:52:30 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Portal Bitrate now finds your PS5 and Portal by their hardware addresses, so router address reservations are no longer needed, and it uses whatever connection reaches your PS5, Ethernet first. Settings has a new Detect button.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-40/PortalBitrate-1.0.dmg" length="3941708" type="application/octet-stream" sparkle:edSignature="xMrX+D9udxhcXMyhrY7l1Ad61+Sei7n6wW0QdkSNMj2LF0AfGKZHrX7TOmVI+5gcpe/mx3iqrooKSwA7gYV2CQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 30 Nov 2026 15:19:39 -0500</pubDate>
             <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
             <sparkle:version>37</sparkle:version>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-36/PortalBitrate-1.0.dmg" length="3845646" type="application/octet-stream" sparkle:edSignature="GaB9RRqN1gYTm+tWMJqyQApe04cFvUYSLR4i6WM7j7v1u/aDZ/aR2yL5BXFEZdThUXqUtTaI2PhBW71bbz/lDg=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 30 Nov 2026 14:37:54 -0500</pubDate>
-            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
-            <sparkle:version>35</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Portal Bitrate 1.0: raise your PlayStation Portal's bitrate from 35 to 200 Mbps, with signed automatic updates.
-]]></description>
-            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-35/PortalBitrate-1.0.dmg" length="3844568" type="application/octet-stream" sparkle:edSignature="4hc+Z1FStaV8nV0YQqwn4OG9oVQmZFrc2Er67rSTV5vTRQAc88EHXDVmk0+33Dh0Hzup8Es30Gz0W6NY+6BzDA=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: IJsgOTrRXMGqFMq7fGJnsJOInHgUvNFTOeAJa1J3PT+B0qYYqpRE8wefqUQEbhNYtUE52BGuJ9Vlg22jCS2xAg==
-length: 3143
+edSignature: Nc9Bvpb+DJvrp01TVNCM/ChlDXgGDUG0xhQSxdV4J5eYPcMHEGrPYMNhpSt+Pie288V3x2O86J8HZ5TA8UFHAQ==
+length: 3258
 -->
