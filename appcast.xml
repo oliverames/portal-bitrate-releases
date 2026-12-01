@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Portal Bitrate</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 01 Dec 2026 11:14:10 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalboost</link>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Portal Bitrate is now Portal Boost. Same app, same license, same settings: only the name changed. portalboost:// links work alongside the older portalbitrate:// ones.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-44/PortalBoost-1.0.dmg" length="3958201" type="application/octet-stream" sparkle:edSignature="bSpXjjBDISOgyxnZMGvZwYQcP1F2G0Rah5ycvv2llm/w9bxXnRI63QsNAQChItdTwz5lrnZb+I0epT1n4OSSDw=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 01 Dec 2026 10:52:05 -0500</pubDate>
             <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
             <sparkle:version>43</sparkle:version>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-42/PortalBitrate-1.0.dmg" length="3958406" type="application/octet-stream" sparkle:edSignature="HL/9HCNYjmZ1+mRW2FEf8eIuvZ8qECycqkWLU7JMJZfNMkN6jtDitm7vGr7YHD7v3X6oQP4cipBpvA6OH5S8Ag=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 30 Nov 2026 15:52:30 -0500</pubDate>
-            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Portal Bitrate now finds your PS5 and Portal by their hardware addresses, so router address reservations are no longer needed, and it uses whatever connection reaches your PS5, Ethernet first. Settings has a new Detect button.
-]]></description>
-            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-40/PortalBitrate-1.0.dmg" length="3941708" type="application/octet-stream" sparkle:edSignature="xMrX+D9udxhcXMyhrY7l1Ad61+Sei7n6wW0QdkSNMj2LF0AfGKZHrX7TOmVI+5gcpe/mx3iqrooKSwA7gYV2CQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: vnBhzstuJJcFeg/0pgxQBZTWwbbNSeZMPT3zasnLhRBOkXyfnLTxO1Yp8sLwPFKjJYNTrVX21KjVmbmVVkfJAQ==
-length: 3373
+edSignature: of8ylNRseQFRrb0XGGix6cwaBQAC+dP0vTfT0twe4mKDaic95GV9QcVZV1pHK75/lxhZzsCrH+tZ5wbZFx9GDA==
+length: 3309
 -->
