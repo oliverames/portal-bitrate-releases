@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Portal Bitrate</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 01 Dec 2026 10:52:05 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
+            <sparkle:version>43</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Fixes the relay delay figure in the status report, which could show a constant 2.5-second delay after the Mac's clock was adjusted. Streaming and the bitrate boost are unchanged.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-43/PortalBitrate-1.0.dmg" length="3958149" type="application/octet-stream" sparkle:edSignature="Y8MqqK0zlzKioJZxl5TU/oUqQ3995Qt1xZG60TvfSryv36+KGaXsORQkt43NQMlvQU97/Y7LCHYDBwgRY4xSAg=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Mon, 30 Nov 2026 16:44:18 -0500</pubDate>
             <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
             <sparkle:version>42</sparkle:version>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-40/PortalBitrate-1.0.dmg" length="3941708" type="application/octet-stream" sparkle:edSignature="xMrX+D9udxhcXMyhrY7l1Ad61+Sei7n6wW0QdkSNMj2LF0AfGKZHrX7TOmVI+5gcpe/mx3iqrooKSwA7gYV2CQ=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 30 Nov 2026 15:19:39 -0500</pubDate>
-            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[65 Mbps is now the recommended setting, and an optional Wi-Fi fallback keeps the boost working while your Ethernet cable is out.
-]]></description>
-            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-37/PortalBitrate-1.0.dmg" length="3855388" type="application/octet-stream" sparkle:edSignature="+8aq81AU0HOTgdiKd5WiWHILZWg8ZLAhaPIEwkypWfmY07mJLPXNXkzbt0UkO4rogUx/Q8eD5uy83/gVYkqbBg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 8TrEY+1Q7+SpFkfX3U/WG7WA8pmzTTrQpDzXrA9hcNa43xVUPTyBeh+IiE5eBjmxO5dpdThs57MrU3n2BZ3kDQ==
-length: 3323
+edSignature: vnBhzstuJJcFeg/0pgxQBZTWwbbNSeZMPT3zasnLhRBOkXyfnLTxO1Yp8sLwPFKjJYNTrVX21KjVmbmVVkfJAQ==
+length: 3373
 -->
