@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Portal Bitrate</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 01 Dec 2026 12:10:32 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalboost</link>
+            <sparkle:version>46</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[A cleaner menu for macOS 27: readable status with what the PS5 confirmed, grouped bitrate choices, and less-used options such as Open at Login and Uninstall moved to Settings. Command-comma now opens Settings.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-46/PortalBoost-1.0.dmg" length="3984823" type="application/octet-stream" sparkle:edSignature="GEWQmH9u754vgcf357P2NjK/56zYEvD8dSbrwaG3ADy3Y7jOWpZNp+CEz87WtERbYkoKA7VKDaoyQ2BXLJqHCA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 01 Dec 2026 11:54:55 -0500</pubDate>
             <link>https://amesconsulting.gumroad.com/l/portalboost</link>
             <sparkle:version>45</sparkle:version>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-44/PortalBoost-1.0.dmg" length="3958201" type="application/octet-stream" sparkle:edSignature="bSpXjjBDISOgyxnZMGvZwYQcP1F2G0Rah5ycvv2llm/w9bxXnRI63QsNAQChItdTwz5lrnZb+I0epT1n4OSSDw=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 01 Dec 2026 10:52:05 -0500</pubDate>
-            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Fixes the relay delay figure in the status report, which could show a constant 2.5-second delay after the Mac's clock was adjusted. Streaming and the bitrate boost are unchanged.
-]]></description>
-            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-43/PortalBitrate-1.0.dmg" length="3958149" type="application/octet-stream" sparkle:edSignature="Y8MqqK0zlzKioJZxl5TU/oUqQ3995Qt1xZG60TvfSryv36+KGaXsORQkt43NQMlvQU97/Y7LCHYDBwgRY4xSAg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: RWXYaELozsEDpnIO9ThDjmOeZ00cLLeIS/GJF1Chf/avkxA9F6s8tMHtiGyxtz16DVmJrN1bhxDcOD1HtQZVDw==
-length: 3339
+edSignature: N+XihrGbZMI1932WMt10u61tnkA8TgnG+Ri95RAj9nytDUvLAAfhPsbWGAe1Oqf52bcucWy7YD/DDZNNiYlPDw==
+length: 3366
 -->
