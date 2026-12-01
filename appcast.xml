@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Portal Bitrate</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 01 Dec 2026 11:54:55 -0500</pubDate>
+            <link>https://amesconsulting.gumroad.com/l/portalboost</link>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Reliability fixes: Portal Boost now notices when your PS5 or Portal moves to a new network address, steps out of the way before your Mac sleeps, and no longer turns the boost off after a Mac has been offline for a while.
+]]></description>
+            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-45/PortalBoost-1.0.dmg" length="3972693" type="application/octet-stream" sparkle:edSignature="OfBycwVjHy3cO8CL6IItlxJD/0WqYUJUvBgb9/Jt7XYeElzYXQ9kM/Efs8jA32NJfqAn3a4J0QxmtyUAGq1gBA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 01 Dec 2026 11:14:10 -0500</pubDate>
             <link>https://amesconsulting.gumroad.com/l/portalboost</link>
             <sparkle:version>44</sparkle:version>
@@ -27,20 +38,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-43/PortalBitrate-1.0.dmg" length="3958149" type="application/octet-stream" sparkle:edSignature="Y8MqqK0zlzKioJZxl5TU/oUqQ3995Qt1xZG60TvfSryv36+KGaXsORQkt43NQMlvQU97/Y7LCHYDBwgRY4xSAg=="/>
         </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Mon, 30 Nov 2026 16:44:18 -0500</pubDate>
-            <link>https://amesconsulting.gumroad.com/l/portalbitrate</link>
-            <sparkle:version>42</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[A fresh install now finds your PS5 and Portal by itself: turn on the PS5 and start a connection on the Portal. Saving devices with the boost off no longer leaves the menu stuck on setup.
-]]></description>
-            <enclosure url="https://github.com/oliverames/portal-bitrate-releases/releases/download/v1.0-42/PortalBitrate-1.0.dmg" length="3958406" type="application/octet-stream" sparkle:edSignature="HL/9HCNYjmZ1+mRW2FEf8eIuvZ8qECycqkWLU7JMJZfNMkN6jtDitm7vGr7YHD7v3X6oQP4cipBpvA6OH5S8Ag=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: of8ylNRseQFRrb0XGGix6cwaBQAC+dP0vTfT0twe4mKDaic95GV9QcVZV1pHK75/lxhZzsCrH+tZ5wbZFx9GDA==
-length: 3309
+edSignature: RWXYaELozsEDpnIO9ThDjmOeZ00cLLeIS/GJF1Chf/avkxA9F6s8tMHtiGyxtz16DVmJrN1bhxDcOD1HtQZVDw==
+length: 3339
 -->
